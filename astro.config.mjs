@@ -21,8 +21,8 @@ export default defineConfig({
   },
   fonts: [
     {
-      provider: fontProviders.google(),
       name: "Kumbh Sans",
+      provider: fontProviders.google(),
       cssVariable: "--font-kumbh-sans",
       weights: [400, 500, 700, 800],
       styles: ["normal"],
