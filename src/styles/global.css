@@ -9,4 +9,6 @@
   --color-theme-navy-950: hsl(229, 23%, 23%);
   --color-theme-gray-500: hsl(227, 10%, 46%);
   --color-theme-gray-100: hsl(225, 10%, 92%);
+
+  --shadow-theme-card: 1px 1px 100px 1px var(--color-theme-gray-500);
 }
